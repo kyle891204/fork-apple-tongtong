@@ -1,4 +1,4 @@
-# 포크 사과 통통 (fork-apple-bounce)
+# 포크 사과 통통 (fork-apple-tongtong)
 
 플라스틱 포크를 다리처럼 꽂은 사과를 눌렀다 놓으면 튀어 오르는 3D 웹 장난감이에요.
 
